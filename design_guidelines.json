@@ -1,0 +1,156 @@
+{
+  "theme_and_archetype": {
+    "domain": "Personal Finance / Fintech",
+    "theme": "light",
+    "archetype": "4 (Swiss & High-Contrast) adapted to 'Editorial Fintech'",
+    "vibe": "Premium, clean, minimal, professional, trustworthy. Mix of Apple Wallet's soft geometries and Notion's structural clarity."
+  },
+  "color_palette": {
+    "background": {
+      "main": "bg-slate-50 dark:bg-slate-950",
+      "surface": "bg-white dark:bg-slate-900",
+      "glass": "bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl"
+    },
+    "brand": {
+      "soft_blue_light": "bg-blue-50 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400",
+      "soft_blue_solid": "bg-blue-500 text-white dark:bg-blue-600",
+      "soft_blue_hover": "hover:bg-blue-600 dark:hover:bg-blue-500"
+    },
+    "text": {
+      "primary": "text-slate-900 dark:text-slate-50",
+      "secondary": "text-slate-500 dark:text-slate-400",
+      "tertiary": "text-slate-400 dark:text-slate-500"
+    },
+    "metrics": {
+      "positive": "text-emerald-600 bg-emerald-50 dark:text-emerald-400 dark:bg-emerald-900/30",
+      "negative": "text-rose-600 bg-rose-50 dark:text-rose-400 dark:bg-rose-900/30",
+      "warning": "text-amber-600 bg-amber-50 dark:text-amber-400 dark:bg-amber-900/30"
+    },
+    "borders": {
+      "subtle": "border-slate-100 dark:border-slate-800",
+      "focus": "focus:ring-2 focus:ring-blue-500 dark:focus:ring-blue-400"
+    }
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Outfit, sans-serif",
+      "body": "Manrope, sans-serif",
+      "numbers": "Outfit, sans-serif"
+    },
+    "scale": {
+      "h1": "text-4xl sm:text-5xl font-light tracking-tight text-slate-900 dark:text-white",
+      "h2": "text-2xl sm:text-3xl font-medium tracking-tight text-slate-900 dark:text-white",
+      "h3": "text-xl sm:text-2xl font-medium text-slate-800 dark:text-slate-100",
+      "card_title": "text-sm font-semibold tracking-wide uppercase text-slate-500 dark:text-slate-400",
+      "body": "text-base text-slate-600 dark:text-slate-300 leading-relaxed",
+      "small": "text-sm text-slate-500 dark:text-slate-400",
+      "metric_large": "text-5xl sm:text-6xl font-light tracking-tighter text-slate-900 dark:text-white"
+    },
+    "rules": [
+      "Use Outfit for all numerical data (balances, scores) to give a structural, modern neo-bank feel.",
+      "Use uppercase with generous tracking (tracking-wider) for card overlines and small labels.",
+      "Avoid pure black for text; always use slate-900 or slate-50."
+    ]
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous Spacing (The Bento Grid Protocol)",
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "dashboard_grid": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+    "card_padding": "p-6 sm:p-8",
+    "border_radius": "rounded-2xl sm:rounded-3xl",
+    "shadows": {
+      "card": "shadow-sm shadow-slate-200/50 dark:shadow-none",
+      "floating": "shadow-xl shadow-slate-200/50 dark:shadow-2xl dark:shadow-black/50"
+    }
+  },
+  "components": {
+    "navigation": {
+      "desktop": "Notion-style left vertical sidebar with soft blue hover states on links.",
+      "mobile": "Apple-style bottom tab bar with glassmorphism (backdrop-blur-xl).",
+      "data_testid": "nav-sidebar"
+    },
+    "cards": {
+      "style": "Flat surface (bg-white dark:bg-slate-900), 1px subtle border (border-slate-100 dark:border-slate-800), rounded-3xl, shadow-sm. Hover effect: slight translate-y-[-2px] and increased shadow.",
+      "data_testid_pattern": "card-{name}"
+    },
+    "buttons": {
+      "primary": "bg-blue-600 text-white rounded-full px-6 py-3 font-medium hover:bg-blue-700 transition-all dark:bg-blue-500 dark:hover:bg-blue-600",
+      "secondary": "bg-slate-100 text-slate-900 rounded-full px-6 py-3 font-medium hover:bg-slate-200 transition-all dark:bg-slate-800 dark:text-white dark:hover:bg-slate-700",
+      "data_testid_pattern": "btn-{action}"
+    },
+    "charts": {
+      "library": "recharts or shadcn/ui charts",
+      "styling": "Remove default cartesian grids (or make them very faint dashed border-slate-100). Use smooth curves (type='monotone') for lines. Add subtle drop shadows to line strokes. Use soft blue and emerald green for data series."
+    },
+    "financial_health_score": {
+      "design": "Large circular gauge/donut chart centered in a card. Gradient arc from amber to emerald based on score. Large text-6xl score in the center.",
+      "data_testid": "financial-health-gauge"
+    },
+    "ai_assistant_chat": {
+      "design": "Floating chat bubble triggering a sliding right panel (or dedicated page). Messages use user: bg-slate-100 (dark:bg-slate-800) and ai: bg-blue-50 with text-blue-900 (dark:bg-blue-900/30 dark:text-blue-100).",
+      "data_testid": "ai-chat-panel"
+    },
+    "transactions_list": {
+      "design": "Minimal list items. Icon left (in a soft circular bg), Title & Category top/bottom, Amount right (Green for income, Slate for expense).",
+      "data_testid": "transaction-list"
+    }
+  },
+  "pages": {
+    "landing_auth": {
+      "layout": "Split screen. Left: Abstract premium white texture with dynamic typography and value prop. Right: Clean, centered login/signup form with Google/Apple SSO buttons.",
+      "hero_image_url": "https://images.pexels.com/photos/1902415/pexels-photo-1902415.jpeg"
+    },
+    "dashboard_home": {
+      "layout": "Bento Grid. Top row: Total Balance (col-span-1 or 2), Monthly Spending & Savings. Middle row: Line chart of trends (col-span-full md:col-span-2 or 3), Financial Health (col-span-1). Bottom row: Recent Transactions (col-span-2), Upcoming Bills/Goals (col-span-1)."
+    },
+    "analytics": {
+      "layout": "Top section: Interactive Donut chart for category breakdown. Middle: Bar charts for month-over-month. Bottom: Income vs Expense trendlines."
+    },
+    "ai_insights": {
+      "layout": "Card-based feed. Each insight is a card with a glowing soft-blue top border (The 'Tracing Beam' effect) to signify AI generation. Includes explanations of spending patterns."
+    },
+    "budgets_and_goals": {
+      "layout": "List of progress bars. Each category/goal has a beautifully rounded progress bar (h-3) filled with specific colors, showing 'Spent X of Y'."
+    },
+    "subscriptions": {
+      "layout": "Grid of cards or a clean table. Highlights recurring payments with logo, cost, and a distinct 'Cancel Suggestion' badge in amber or blue."
+    }
+  },
+  "motion_and_interactions": {
+    "hover_states": "All interactive elements must change state. Cards lift slightly, buttons darken.",
+    "page_transitions": "Framer Motion fade and slight slide-up (y: 10, opacity: 0 to 1) staggered for bento grid children.",
+    "charts_animation": "Animate data lines drawing in from left to right."
+  },
+  "assets_and_media": {
+    "icons": {
+      "library": "lucide-react",
+      "style": "Clean, minimal default lucide icons to match the high-end fintech vibe."
+    },
+    "image_urls": [
+      {
+        "category": "landing_hero_background",
+        "url": "https://images.pexels.com/photos/1902415/pexels-photo-1902415.jpeg",
+        "description": "Elegant white textured surface for auth/landing page backgrounds."
+      },
+      {
+        "category": "ai_insights_hero",
+        "url": "https://images.pexels.com/photos/11458867/pexels-photo-11458867.jpeg",
+        "description": "Abstract blue glass 3d shape to represent AI intelligence visually."
+      },
+      {
+        "category": "social_proof_lifestyle",
+        "url": "https://images.pexels.com/photos/7620902/pexels-photo-7620902.jpeg",
+        "description": "Modern Indian man using payment app, for landing page context."
+      }
+    ]
+  },
+  "accessibility_and_testing": {
+    "contrast": "Ensure text-slate-500 passes APCA minimum against white backgrounds. If not, use text-slate-600.",
+    "testing_attributes": "All buttons, inputs, navigation links, and major cards MUST have a data-testid attribute formatted as kebab-case (e.g., data-testid='login-submit-button').",
+    "reduced_motion": "Wrap major framer-motion animations with useReducedMotion hooks if needed."
+  },
+  "indian_context_specifics": {
+    "currency": "Format all balances using the Indian Rupee symbol (₹) and Indian numbering system (e.g., ₹1,50,000).",
+    "tax_sections": "In AI insights or goals, reference '80C Tax Savings', 'UPI Transactions' for localized familiarity."
+  }
+}
